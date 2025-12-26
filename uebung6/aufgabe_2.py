@@ -18,6 +18,7 @@ match (tee):
 
 q = input("Willst du auch Zucker um 0.10 Cent exta (j/n): ")
 match (q):
+
     case "j":
         price += 10
         print(f"Ok, hier ist dein Tee mit Zucker. Das macht {price} €")
